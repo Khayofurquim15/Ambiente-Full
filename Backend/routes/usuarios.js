@@ -8,13 +8,17 @@ const prisma = new PrismaClient();
 
 route.post('/cadastrar', async (req, res)=> {
     try {
-        const {nome, email, password} = req.body;
-
+        const {name, email, password} = req.body;
+        
         const user = await prisma.user.create({
-            data: {nome, email, password},
+            data: {
+                name,
+                email,
+                password,
+            },
         });
         
-        res.status(201).json({message:'Usuario cadatrado com sucesso!'});
+        res.status(201).json({message:'Usuario cadastrado com sucesso!'});
     } catch (error) {
         console.log(error);
         res.status(501).json({message:'Erro ao cadastrar usuario...'});
