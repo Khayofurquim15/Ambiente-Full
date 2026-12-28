@@ -2,7 +2,8 @@ import express, { json } from 'express';
 import dotenv from 'dotenv/config';
 import  Message from './routes/message.js';
 import cors from 'cors';
-import { PrismaClient } from './generated/prisma';
+import { PrismaClient } from './generated/prisma/index.js';
+import Usuarios from './routes/usuarios.js';
 
 
 const app = express();
@@ -14,9 +15,10 @@ app.use(cors({origin:'http://localhost:5173'}));
 const port = process.env.PORT;
 
 const prisma = new PrismaClient(); 
-module.exports = prisma; // assim todas as rotas podem usar prisma
 
 app.use('/message', Message);
+
+app.use('/usuarios', Usuarios);
 
 app.listen(port, ()=> {
     console.log('Servidor rodandooooo!')
