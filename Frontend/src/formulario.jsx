@@ -28,12 +28,12 @@ function Cadastro(){
                 }),
             });
 
-            if(!resposta.ok){
-                throw new Error(`Erro no servidor: ${resposta.status} `);
-            }
-
             const data = await resposta.json();
-            setStatus(data.message); 
+            setStatus(data.message);
+
+            if(!resposta.ok){
+                throw new Error(`Erro no cadastro: ${resposta.status}`);
+            }
 
             setEmail('');
             setName('');

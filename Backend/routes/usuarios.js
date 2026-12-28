@@ -11,6 +11,14 @@ route.post('/cadastrar', async (req, res)=> {
     try {
         const {name, email, password} = req.body;
 
+        const findUser = await prisma.user.findUnique({
+            where:{email: email},
+        });
+
+        if(findUser){
+            throw new Error('Usuario já cadastrado!');
+        }
+
         const salt = await bcrypt.genSalt(10);
         const hashPassword = await bcrypt.hash(password, salt);
         
@@ -23,9 +31,12 @@ route.post('/cadastrar', async (req, res)=> {
         });
         
         res.status(201).json({message:'Usuario cadastrado com sucesso!'});
+    
     } catch (error) {
         console.log(error);
-        res.status(501).json({message:'Erro ao cadastrar usuario...'});
+        return res.status(400).json({
+            message: error.message
+        });
     }
 });
 
