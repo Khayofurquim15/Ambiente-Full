@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './App.css';
 import Cadastro from './formulario';
+import Login from './login';
 
 function App() {
 
@@ -29,6 +30,9 @@ function App() {
       <button onClick={PegarMensagem} >Ver Mensagem</button>
 
       <Cadastro />
+
+      <Login />
+
     </div>
   );
 };

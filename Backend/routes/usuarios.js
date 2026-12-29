@@ -47,7 +47,7 @@ route.post('/cadastrar', async (req, res)=> {
 
 route.post('/login', async (req, res)=> {
     try {
-        const {name, email, password} = req.body;
+        const {email, password} = req.body;
 
         // procura o usuario pelo email
         const user = await prisma.user.findUnique({
