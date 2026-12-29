@@ -1,9 +1,13 @@
 import express from 'express';
 import { PrismaClient } from '../generated/prisma/index.js';
 import bcrypt from 'bcryptjs';
+import dotenv from 'dotenv';
+import jwt from 'jsonwebtoken';
 
 const app = express();
 const route = express.Router();
+
+const JWT_SECRET = process.env.JWT_SECRET;
 
 // faz a conecção do banco atraves do prisma
 const prisma = new PrismaClient();
