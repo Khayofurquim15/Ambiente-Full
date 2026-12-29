@@ -1,7 +1,4 @@
 import { useState } from 'react';
-import './App.css';
-import Cadastro from './formulario';
-import Login from './login';
 
 function App() {
 
@@ -25,13 +22,10 @@ function App() {
 
   return (
     <div>
+      <h1>Home Page</h1>
       <h1>Esse é seu FrontEnd</h1>
       <h2>{title}</h2>
       <button onClick={PegarMensagem} >Ver Mensagem</button>
-
-      <Cadastro />
-
-      <Login />
 
     </div>
   );
