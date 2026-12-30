@@ -46,7 +46,7 @@ function Login(){
 
             <input
                 type="email"
-                placeholder="Seu email ficticio..."
+                placeholder="Digite seu email ficticio..."
                 required
                 id="email"
                 onChange={(e)=> setEmail(e.target.value)}
@@ -55,7 +55,7 @@ function Login(){
 
             <input
                 type="password"
-                placeholder="Sua senha..."
+                placeholder="Digite sua senha..."
                 required
                 id="password"
                 onChange={(e)=> setPassword(e.target.value)}
@@ -63,7 +63,7 @@ function Login(){
             />
 
             <button type="submit" >
-                Entrar
+                Entrar na conta
             </button>
 
             <p>{status}</p>
