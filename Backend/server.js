@@ -11,7 +11,7 @@ app.use(express.json());
 
 app.use(cors({origin:'http://localhost:5173'}));
 
-// puxa a porta atraves do .env
+// puxa a porta dentro do .env atraves do dotevn //
 const port = process.env.PORT;
 
 const prisma = new PrismaClient(); 
