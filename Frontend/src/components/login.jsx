@@ -42,7 +42,7 @@ function Login(){
 
     return(
         <form onSubmit={HandleSubmit} >
-            <h2>Entrar na conta</h2>
+            <h2>Entre na sua conta.</h2>
 
             <input
                 type="email"
