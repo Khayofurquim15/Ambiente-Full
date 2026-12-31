@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Tasks from '../components/tasks';
 
 function App() {
 
@@ -26,6 +27,10 @@ function App() {
       <h1>Esse é seu FrontEnd</h1>
       <h2>{title}</h2>
       <button onClick={PegarMensagem} >Ver Mensagem</button>
+
+      <Tasks />
+
+      <p>Fiz uma nova branch! Branchs: Master {">"} Develop {">"} NovaBranch. </p>
 
     </div>
   );
