@@ -5,7 +5,7 @@ import Cadastro from "../components/formulario";
 function Entrada(){
     return(
         <div>
-            <h1>Área de autenticação</h1>
+            <h1>Sejá bem vindo!</h1>
 
             <Login />
 
