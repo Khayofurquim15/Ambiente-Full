@@ -11,3 +11,13 @@ Projeto full stack basico para aprendizado, hash de senhas, token de usuarios, e
 -Bcrypt
 -JWT
 -MongoDb
+
+# usando git no terminal
+
+-> git status = para informações
+
+-> git add NomeDoArquivo.html = para colocar o arquivo em staged/preparado
+
+-> git commit -m"aqui vai a mensagem e feche as aspas" = para fazer o commit dos arquivos prontos
+
+-> git push = 
