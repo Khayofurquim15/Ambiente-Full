@@ -9,6 +9,13 @@ function Tasks() {
         task3: false
     });
 
+    const [message, setMessage] = useState("");
+
+    setTimeout(() => {
+        setMessage("Se passou 5 segundos.");
+        console.log("Se passou 5 segundos.");
+    }, 5000); // ex: 1000 = 1 segundo
+
   return (
     <div>
       <h1>Aprendendo a usar Branchs</h1>
@@ -52,7 +59,9 @@ function Tasks() {
             {tasks.task2 && <li>Task 2</li>}
             {tasks.task3 && <li>Task 3</li>}
         </ul>
-      
+
+        <p>{message}</p>
+
     </div>
   );
 }
