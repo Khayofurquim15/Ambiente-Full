@@ -30,7 +30,7 @@ function App() {
 
       <Tasks />
 
-      <p>Fiz uma nova branch! Branchs: Master {">"} Develop {">"} NovaBranch. </p>
+      <p>Minhas Branchs: Master {">"} Develop {">"} NovaBranch. </p>
 
     </div>
   );

@@ -17,13 +17,31 @@ function Tasks() {
 
         <form>
 
-            <input type="checkbox" id="task1" name="task1" value="task1" checked={tasks.task1} onChange={(e) => setTasks({...tasks, task1: e.target.checked})} />
+            <input
+              type="checkbox"
+              id="task1" name="task1"
+              value="task1"
+              checked={tasks.task1}
+              onChange={(e) => setTasks({...tasks, task1: e.target.checked})}
+            />
             <label htmlFor="task1">Task 1</label>
 
-            <input type="checkbox" id="task2" name="task2" value="task2" checked={tasks.task2} onChange={(e) => setTasks({...tasks, task2: e.target.checked})} />
+            <input
+              type="checkbox"
+              id="task2" name="task2"
+              value="task2"
+              checked={tasks.task2}
+              onChange={(e) => setTasks({...tasks, task2: e.target.checked})}
+            />
             <label htmlFor="task2">Task 2</label>
 
-            <input type="checkbox" id="task3" name="task3" value="task3" checked={tasks.task3} onChange={(e) => setTasks({...tasks, task3: e.target.checked})} />
+            <input
+              type="checkbox"
+              id="task3" name="task3"
+              value="task3"
+              checked={tasks.task3}
+              onChange={(e) => setTasks({...tasks, task3: e.target.checked})}
+            />
             <label htmlFor="task3">Task 3</label>
 
         </form>
